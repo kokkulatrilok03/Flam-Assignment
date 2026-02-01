@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collaborative Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Collaborative Drawing</h1>
+            <div class="controls">
+                <button id="undoBtn" class="btn">Undo</button>
+                <button id="clearBtn" class="btn">Clear</button>
+                <div class="info">
+                    <span id="userInfo"></span>
+                    <span id="roomInfo">Room: <input type="text" id="roomInput" value="default" /></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="canvas-container">
+            <canvas id="drawingCanvas"></canvas>
+            <div id="cursors"></div>
+        </div>
+        
+        <div class="footer">
+            <p>Draw together in real-time! Share the room name with others to collaborate.</p>
+        </div>
+    </div>
+    
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="canvas.js"></script>
+    <script src="websocket.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
+
